@@ -41,7 +41,7 @@ season 0+: custom AES algorithm.
 * 14th Mar 2025 Latest: `0x46AE92E7EDF23D936FC2D07F8548685260C5EAEF553E727216619C151859246B`
 
 **extraction guide:**
-for latest build### , use this quickbms script:
+for latest build, use this quickbms script:
 ```quickbms
 
 math NO_TAIL_INFO = 0

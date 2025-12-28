@@ -563,7 +563,7 @@ decoded token example (pragmaGameToken):
 * inventory data validated by playerID only (could swap ID to fetch dev inventories).
 * party invites checked playerID only (could force invite anyone).
 
-## reversing & offsets (season 1)
+## reversing & offsets (season 1 latest)
 
 **known offsets:**
 ```cpp

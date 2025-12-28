@@ -25,7 +25,7 @@ the game packs 3 main PEs:
 1. `SpectreClient.exe`: wraps steam api, launches the BE executable with appid/steamid env vars.
 2. `SpectreClient_BE.exe`: launches battleeye kernel driver/service, then launches the shipping exe.
 3. `SpectreClient-Win64-Shipping.exe`: the actual game.
-* `SpectreClient-Win64-Test.exe`: exists but has zero antitamper/anticheat.
+* `SpectreClient-Win64-Test.exe`: rare, doesnt load antitamper / anticheat - which is very nice.
 
 **launch note:**
 you can launch any build without battleeye by running `SpectreClient-Win64-Shipping.exe` directly. mountaintop relied on steam auth + BEClient_x64.dll checks for security.
